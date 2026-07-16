@@ -1,0 +1,6 @@
+aws_region      = "us-east-1"
+project_name    = "ml-experiment"
+environment     = "staging"
+container_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/ml-experiment-service:latest"
+container_port  = 8080
+desired_count   = 1
